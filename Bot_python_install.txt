@@ -1,0 +1,30 @@
+first python install
+pip install requests pyautogui
+pip install pywinauto
+
+
+install ngrok
+download
+
+pip install pyngrokngrok config add-authtoken 3Dd36yxayGftYvoQ8EDaYzeYta9_5m1NkR7K1ntpVcw8xZK6A
+
+ngrok http 5000
+ngrok https://fanning-landlady-ultimate.ngrok-free.dev 5000
+
+python -m pip install flask-cors
+pip install flask pyodbc
+
+run 
+ngrok http 5000
+ngrok https://fanning-landlady-ultimate.ngrok-free.dev:5000
+ngrok http http://192.168.92.108:5000
+
+python sql_bridge.py
+
+
+
+
+curl -X POST https://fanning-landlady-ultimate.ngrok-free.dev/create_task ^
+-H "Content-Type: application/json" ^
+-H "ngrok-skip-browser-warning: true" ^
+-d "{\"action\":\"tb_date_to_date\",\"start_code\":\"20010001\",\"end_code\":\"20010010\"}"
