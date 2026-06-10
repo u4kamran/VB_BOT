@@ -1,6 +1,10 @@
 first python install
 pip install requests pyautogui
 pip install pywinauto
+pip install bcrypt
+pip install flask_limiter
+
+
 
 
 install ngrok

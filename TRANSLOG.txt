@@ -1,2 +1,143 @@
 12/12/2013 8:08:16 PM,	 Form # :3,	New ;   Book #.1;  Fiscal ID 6;  V.# 18 ; Seriral Code. 56; ,	 User Name : SA
 13-05-2026 9:52:19 AM,	 Form # :3,	New ;   Book #.1;  Fiscal ID 11;  V.# 1 ; Seriral Code. 2277; ,	 User Name : SA
+10/06/2026 8:44:05 PM,	 Form # :0,	******** Start Add / Modify by Administrator ********ITEM_ID--1010030001
+ITEM_TITLE--REAGENT BOTTLES 1000 ML ***P-236
+ITEM_SHORT--Nil
+AC_LEVEL--4
+ED_STATUS--0
+ITEM_OEM--0
+manualid--10
+barcodeid--0
+UOM_ID--1
+COUNTRY_ID--1
+TNOT--8
+OQTY--21
+OAMT--13650
+CQTY--10
+CAMT--6450
+avg_cost--645
+Mr_Cost--0
+ITEM_NATURE--0
+MIN_LEVEL--0
+MAX_LEVEL--0
+RO_QTY--0
+CRITICAL_LEVEL--0
+VISACARD_RATE--0
+SALES_RATE--0
+COST_RATE--0
+DISC_P1--0
+DISC_P2--0
+DISC_P3--0
+DISC_P4--0
+GL_SALES_ID--40010001
+GL_PUR_ID--40010001
+GL_CONS_ID--40010001
+GL_DISC_ID--40010001
+GL_STAX_ID--40010001
+STAX_REG--0
+STAX_UNREG--0
+REMARKS--Nil
+cprocess_id--0
+qtycdebit--0
+qtyccredit--0
+amtcdebit--0
+amtccredit--0
+QTYTCBAL--0
+amttcbal--0
+qtynetbal--0
+amtnetbal--0
+qtynetclosing--0
+amtnetclosing--0
+co_id--1
+OQTY1--0
+OAMT1--0
+CQTY1--0
+CAMT1--0
+TNOT1--0
+MIN_LEVEL1--0
+MAX_LEVEL1--0
+RO_QTY1--0
+CRITICAL_LEVEL1--0
+BARCODEID_WS--0
+CAT_ID--0
+******** End Add / Modify by Administrator ********,	 User Name : Administrator
+10/06/2026 8:44:05 PM,	 Form # :0,	select max(serial_no) as nextid from gc0002s where l_uid=103,	 User Name : Administrator
+10/06/2026 8:44:05 PM,	 Form # :0,	SELECT * FROM sms_persons WHERE allow = 1 ,	 User Name : Administrator
+10/06/2026 8:44:08 PM,	 Form # :0,	SELECT * FROM fin_cat WHERE item_id = 1010030002,	 User Name : Administrator
+10/06/2026 8:44:09 PM,	 Form # :0,	SELECT * FROM v_fin_item WHERE item_id = 1010030002,	 User Name : Administrator
+10/06/2026 8:44:09 PM,	 Form # :0,	SELECT * FROM Country WHERE Country_id = 1,	 User Name : Administrator
+10/06/2026 8:44:09 PM,	 Form # :0,	SELECT * FROM fin_item WHERE item_id = 1010030002,	 User Name : Administrator
+10/06/2026 8:44:09 PM,	 Form # :0,	select top 5 PROD_ID,doc_date,supplier_title, QTY,(TOTAL_AMT/QTY) as rate, Exp_Date from v_fin_pur_exp_date where ITEM_ID = '1010030002' order by doc_date desc,	 User Name : Administrator
+10/06/2026 8:44:09 PM,	 Form # :0,	select top 5 Inv_ID,doc_date,customer_title, QTY,(TOTAL_AMT/QTY) as rate from v_inv1 where ITEM_ID = '1010030002' order by doc_date desc,	 User Name : Administrator
+10/06/2026 8:44:09 PM,	 Form # :0,	SELECT * FROM fin_cat WHERE item_id = 1010030002,	 User Name : Administrator
+10/06/2026 8:44:09 PM,	 Form # :0,	SELECT * FROM v_fin_item WHERE item_id = 1010030002,	 User Name : Administrator
+10/06/2026 8:44:09 PM,	 Form # :0,	SELECT * FROM Country WHERE Country_id = 1,	 User Name : Administrator
+10/06/2026 8:44:09 PM,	 Form # :0,	SELECT * FROM fin_item WHERE item_id = 1010030002,	 User Name : Administrator
+10/06/2026 8:44:09 PM,	 Form # :0,	select top 5 PROD_ID,doc_date,supplier_title, QTY,(TOTAL_AMT/QTY) as rate, Exp_Date from v_fin_pur_exp_date where ITEM_ID = '1010030002' order by doc_date desc,	 User Name : Administrator
+10/06/2026 8:44:09 PM,	 Form # :0,	select top 5 Inv_ID,doc_date,customer_title, QTY,(TOTAL_AMT/QTY) as rate from v_inv1 where ITEM_ID = '1010030002' order by doc_date desc,	 User Name : Administrator
+10/06/2026 8:44:12 PM,	 Form # :0,	SELECT * FROM fin_item WHERE item_id = 1010030002,	 User Name : Administrator
+10/06/2026 8:44:12 PM,	 Form # :0,	SELECT * FROM fin_item WHERE item_id = 1010030002,	 User Name : Administrator
+10/06/2026 8:44:12 PM,	 Form # :0,	******** Start Add / Modify by Administrator ********ITEM_ID--1010030002
+ITEM_TITLE--REAGENT BOTTLES 500 ML ***P-240
+ITEM_SHORT--Nil
+AC_LEVEL--4
+ED_STATUS--0
+ITEM_OEM--0
+manualid--11
+barcodeid--0
+UOM_ID--1
+COUNTRY_ID--1
+TNOT--7
+OQTY--4
+OAMT--1320
+CQTY--26
+CAMT--8811.1111
+avg_cost--338.8889
+Mr_Cost--0
+ITEM_NATURE--0
+MIN_LEVEL--0
+MAX_LEVEL--0
+RO_QTY--0
+CRITICAL_LEVEL--0
+VISACARD_RATE--0
+SALES_RATE--0
+COST_RATE--0
+DISC_P1--0
+DISC_P2--0
+DISC_P3--0
+DISC_P4--0
+GL_SALES_ID--40010001
+GL_PUR_ID--40010001
+GL_CONS_ID--40010001
+GL_DISC_ID--40010001
+GL_STAX_ID--40010001
+STAX_REG--0
+STAX_UNREG--0
+REMARKS--Nil
+cprocess_id--0
+qtycdebit--0
+qtyccredit--0
+amtcdebit--0
+amtccredit--0
+QTYTCBAL--0
+amttcbal--0
+qtynetbal--0
+amtnetbal--0
+qtynetclosing--0
+amtnetclosing--0
+co_id--1
+OQTY1--0
+OAMT1--0
+CQTY1--0
+CAMT1--0
+TNOT1--0
+MIN_LEVEL1--0
+MAX_LEVEL1--0
+RO_QTY1--0
+CRITICAL_LEVEL1--0
+BARCODEID_WS--0
+CAT_ID--0
+******** End Add / Modify by Administrator ********,	 User Name : Administrator
+10/06/2026 8:44:12 PM,	 Form # :0,	select max(serial_no) as nextid from gc0002s where l_uid=103,	 User Name : Administrator
+10/06/2026 8:44:12 PM,	 Form # :0,	SELECT * FROM sms_persons WHERE allow = 1 ,	 User Name : Administrator
+10/06/2026 8:44:20 PM,	 Form # :0,	select * from fin_item where ac_level = 4 and  item_id=1,	 User Name : Administrator
