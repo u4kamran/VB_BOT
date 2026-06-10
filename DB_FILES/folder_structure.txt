@@ -1,0 +1,1 @@
+mkdir -p /home/claude/erp_portal/{sql,flask,php,static/{css,js,img},templates,config,docs}
